@@ -251,7 +251,3 @@ The next lab will explore Terraform's native testing framework, test files (`.tf
 Build it as code. Validate it. Deploy it. Understand it. Improve it.
 
 *Personal Cloud Engineering & Infrastructure as Code Learning Lab — Lab 02.*
-
----
-
-[⬆ Back to Lab Index](../../README.md)
