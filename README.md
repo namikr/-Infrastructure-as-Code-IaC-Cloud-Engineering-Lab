@@ -18,6 +18,7 @@ A hands-on repository for exploring modern **Infrastructure as Code**, cloud pro
 - [Technology Landscape](#-technology-landscape)
 - [Labs & Projects](#-labs--projects)
 - [Testing, Security & Governance](#-testing-security--governance)
+- [Labs Index](labs/README.md)
 - [Repository Structure](#-repository-structure)
 - [Learning Roadmap](#-learning-roadmap)
 - [References & Learning Resources](#-references--learning-resources)
@@ -134,8 +135,8 @@ flowchart LR
 > The project list below is a suggested hands-on path. Mark each lab complete as its implementation and notes are added to the repository.
 
 
-- [X] **Lab 01 — Git Fundamentals**: initialize a repo, branches, commits, pull requests, and change history.
-- [ ] **Lab 02 — Terraform Fundamentals**: provision a small cloud environment; explore variables, outputs, state, and modules.
+- [X] **[Lab 01 — Git Fundamentals](labs/01-git-fundamentals/README.md)**: initialize a repo, branches, commits, pull requests, and change history.
+- [X] **[Lab 02 — Terraform Fundamentals](labs/02-terraform-fundamentals/README.md)**: provision a small cloud environment; explore variables, outputs, state, and modules.
 - [ ] **Lab 03 — Terraform Testing**: add native Terraform tests and experiment with test mocks.
 - [ ] **Lab 04 — Infrastructure Drift**: intentionally change a resource and detect configuration drift.
 - [ ] **Lab 05 — Configuration Automation**: use Ansible to configure a host and make runs repeatable.
@@ -190,15 +191,13 @@ flowchart LR
 ## 📁 Repository Structure
 
 ```text
-infrastructure-as-code-lab/
+Infrastructure-as-Code-IaC-Cloud-Engineering-Lab/
 ├── README.md
 ├── docs/
-│   ├── concepts/
-│   ├── architecture/
-│   └── notes/
+│   └── (shared project documentation)
 ├── labs/
 │   ├── 01-git-fundamentals/
-│   ├── 02-terraform-basics/
+│   ├── 02-terraform-fundamentals/
 │   ├── 03-terraform-testing/
 │   ├── 04-drift-detection/
 │   ├── 05-ansible-automation/
@@ -209,9 +208,7 @@ infrastructure-as-code-lab/
 │   ├── 10-policy-as-code/
 │   ├── 11-python-boto3/
 │   └── 12-serverless/
-├── scripts/
-├── diagrams/
-└── resources/
+└── LICENSE
 ```
 
 Each lab should ideally include:
@@ -296,8 +293,8 @@ Use this repository as a living engineering notebook. Record what you built, wha
 
 | Lab | Status | Notes / Lessons Learned |
 |---|---|---|
-| Git Fundamentals | 🟡 Planned | |
-| Terraform Basics | 🟡 Planned | |
+| Git Fundamentals | 🟢 Complete | Version control workflow documented |
+| Terraform Basics | 🟢 Complete | AWS fundamentals lab and modules implemented |
 | Terraform Testing | 🟡 Planned | |
 | Drift Detection | 🟡 Planned | |
 | Ansible Automation | 🟡 Planned | |
